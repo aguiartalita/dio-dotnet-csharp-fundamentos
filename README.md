@@ -27,6 +27,14 @@ Repositório criado para registrar os estudos e práticas do curso de **.NET com
 - OR (`||`)
 - NOT (`!`)
 
+### Operadores Aritméticos
+- Introdução aos operadores aritméticos em C#
+- Criação de uma calculadora com funções
+- Potência (`Math.Pow`)
+- Raiz quadrada (`Math.Sqrt`)
+- Funções trigonométricas (`Math.Sin`, `Math.Cos`, `Math.Tan`)
+- Incremento (`++`) e decremento (`--`)
+
 ## 🎯 Objetivo
 Consolidar os fundamentos da linguagem C#, praticando conceitos essenciais da plataforma .NET e mantendo um histórico organizado de evolução no GitHub.
 
@@ -40,4 +48,3 @@ Consolidar os fundamentos da linguagem C#, praticando conceitos essenciais da pl
 
 ---
 📌 Repositório educacional para fins de estudo.
-
