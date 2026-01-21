@@ -1,0 +1,14 @@
+D:\Users\User\Documents\Repos\.net dio\c#\exemplosFundamentos_dio\bin\Debug\net10.0\exemplosFundamentos_dio.exe
+D:\Users\User\Documents\Repos\.net dio\c#\exemplosFundamentos_dio\bin\Debug\net10.0\exemplosFundamentos_dio.deps.json
+D:\Users\User\Documents\Repos\.net dio\c#\exemplosFundamentos_dio\bin\Debug\net10.0\exemplosFundamentos_dio.runtimeconfig.json
+D:\Users\User\Documents\Repos\.net dio\c#\exemplosFundamentos_dio\bin\Debug\net10.0\exemplosFundamentos_dio.dll
+D:\Users\User\Documents\Repos\.net dio\c#\exemplosFundamentos_dio\bin\Debug\net10.0\exemplosFundamentos_dio.pdb
+D:\Users\User\Documents\Repos\.net dio\c#\exemplosFundamentos_dio\obj\Debug\net10.0\exemplosFundamentos_dio.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\User\Documents\Repos\.net dio\c#\exemplosFundamentos_dio\obj\Debug\net10.0\exemplosFundamentos_dio.AssemblyInfoInputs.cache
+D:\Users\User\Documents\Repos\.net dio\c#\exemplosFundamentos_dio\obj\Debug\net10.0\exemplosFundamentos_dio.AssemblyInfo.cs
+D:\Users\User\Documents\Repos\.net dio\c#\exemplosFundamentos_dio\obj\Debug\net10.0\exemplosFundamentos_dio.csproj.CoreCompileInputs.cache
+D:\Users\User\Documents\Repos\.net dio\c#\exemplosFundamentos_dio\obj\Debug\net10.0\exemplosFundamentos_dio.dll
+D:\Users\User\Documents\Repos\.net dio\c#\exemplosFundamentos_dio\obj\Debug\net10.0\refint\exemplosFundamentos_dio.dll
+D:\Users\User\Documents\Repos\.net dio\c#\exemplosFundamentos_dio\obj\Debug\net10.0\exemplosFundamentos_dio.pdb
+D:\Users\User\Documents\Repos\.net dio\c#\exemplosFundamentos_dio\obj\Debug\net10.0\exemplosFundamentos_dio.genruntimeconfig.cache
+D:\Users\User\Documents\Repos\.net dio\c#\exemplosFundamentos_dio\obj\Debug\net10.0\ref\exemplosFundamentos_dio.dll
