@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("exemplosFundamentos_dio")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e902c3298e2dd44181c3fccf6e6fb35d5ee964eb")]
 [assembly: System.Reflection.AssemblyProductAttribute("exemplosFundamentos_dio")]
 [assembly: System.Reflection.AssemblyTitleAttribute("exemplosFundamentos_dio")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
