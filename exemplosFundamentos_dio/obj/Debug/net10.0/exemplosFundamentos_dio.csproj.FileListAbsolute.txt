@@ -12,3 +12,4 @@ D:\Users\User\Documents\Repos\.net dio\c#\exemplosFundamentos_dio\obj\Debug\net1
 D:\Users\User\Documents\Repos\.net dio\c#\exemplosFundamentos_dio\obj\Debug\net10.0\exemplosFundamentos_dio.pdb
 D:\Users\User\Documents\Repos\.net dio\c#\exemplosFundamentos_dio\obj\Debug\net10.0\exemplosFundamentos_dio.genruntimeconfig.cache
 D:\Users\User\Documents\Repos\.net dio\c#\exemplosFundamentos_dio\obj\Debug\net10.0\ref\exemplosFundamentos_dio.dll
+D:\Users\User\Documents\Repos\.net dio\c#\exemplosFundamentos_dio\obj\Debug\net10.0\exemplosFundamentos_dio.sourcelink.json
